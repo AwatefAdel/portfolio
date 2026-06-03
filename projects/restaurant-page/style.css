@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    z-index: 1000;
+    background: rgba(0,0,0,0.6);
+    height: 50px;
+}
+
+.navbar .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar ul li a:hover{
+    color: #ff4d4d;
+}
+
+/* HERO */
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 0;
+}
+
+.hero h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.btn{
+    background: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.btn.secondary{
+    background: transparent;
+    border: 2px solid white;
+}
+
+/* SECTIONS */
+section{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about, .menu, .contact{
+    max-width: 900px;
+    margin: auto;
+}
+
+/* MENU */
+.menu-items{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.item{
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.item:hover{
+    transform: translateY(-5px);
+}
+
+.item img{
+    width: 100%;
+    height: 50%;
+    flex: content;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact{
+    background: #111;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px){
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 20px;
+    }
+
+    .menu-items{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .item{
+        width: 90%;
+    }
+}
